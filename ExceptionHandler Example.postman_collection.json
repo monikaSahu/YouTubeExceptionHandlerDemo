@@ -1,0 +1,18 @@
+{
+	"info": {
+		"_postman_id": "4200d1b3-fa61-4012-8aa6-97994930da39",
+		"name": "ExceptionHandler Example",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "18755780"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
